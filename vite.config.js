@@ -1,3 +1,3 @@
 import { defineConfig } from 'vite';
 
-export default defineConfig({ base: './' });
+export default defineConfig({ root: 'site', base: './', build: { outDir: '../dist', emptyOutDir: true } });
